@@ -1,0 +1,6 @@
+{
+  "name": "Project Zomboid",
+  "description": "A 3D tactical zombie survival shooter with dynamic flashlight lighting, procedural Web Audio, escalating waves, and desktop/mobile controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
